@@ -20,14 +20,14 @@
     "@eslint/js": "10.0.1",
     "@parcel/packager-raw-url": "2.16.4",
     "@parcel/transformer-webmanifest": "2.16.4",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "globals": "17.15.0",
     "parcel": "2.16.4",
     "rimraf": "6.1.4"
   },
   "resolutions": {
-    "glob": "15.0.2",
-    "minimatch": "11.0.10",
+    "glob": "15.0.3",
+    "minimatch": "11.0.12",
     "picomatch": "4.0.7"
   }
 }
